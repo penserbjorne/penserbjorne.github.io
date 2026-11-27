@@ -1,7 +1,6 @@
 ---
-title: "Contact"
-draft: false
-layout: staticpage
+icon: fas fa-envelope
+order: 5
 ---
 
 Mail me:

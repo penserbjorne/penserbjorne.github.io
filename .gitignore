@@ -1,0 +1,45 @@
+# Bundler / Ruby
+.bundle
+vendor
+Gemfile.lock
+*.gem
+.ruby-version
+.ruby-gemset
+.byebug_history
+
+# Jekyll build output and caches
+_site
+.jekyll-cache
+.jekyll-metadata
+.sass-cache
+
+# NPM dependencies
+node_modules
+package-lock.json
+
+# Chirpy generated assets
+_sass/vendors
+assets/js/dist
+
+# IDE / editors
+.idea
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+*.sublime-*
+*.swp
+*.swo
+*.bak
+*~
+
+# Logs and secrets
+*.log
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db

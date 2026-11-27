@@ -1,11 +1,10 @@
 ---
 title: "Hola Mundo!"
-date: 2024-03-20
-draft: false
+date: 2024-03-20 00:00:00 -0600
 description: "First entry!"
-image: "/img/mawar.png"
+categories: [Blog]
+tags: [general]
 ---
-![mawar](/img/mawar.png)
 
 Hola Mundo!
 
